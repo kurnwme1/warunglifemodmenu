@@ -1,8 +1,8 @@
 {
     "versionCode":  53,
     "versionName":  "1.3.1",
-    "buildId":  "20261130045436",
-    "changelog":  "Update untuk Warung Life v1.3.1 (Code 53): sinkronisasi offset GameState, jendela jam 05.00 WIB \u0026 Sholat Jumat/Kios Milik, perlindungan anti-cheat Leaderboard (sembunyikan Tab Uang, stok water-fill potong modal jujur, pengecualian Adu Laris).",
-    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_1.3.1-53_20261130045436.apk",
-    "releaseDate":  "2026-11-30 04:55:37"
+    "buildId":  "20261130052032",
+    "changelog":  "Pembaruan WL Mod Menu v1.3.1 (Code 53): tambah Auto Adu Laris (baca rak acak \u0026 tap asli aman Leaderboard), Safe Leaderboard Mode default ON, sembunyikan Tab Belanja \u0026 fitur berisiko (Ikan Dewa, jual tas, jam beku permanen), cache scan memori \u0026 preset AFK aman.",
+    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_1.3.1-53_20261130052032.apk",
+    "releaseDate":  "2026-11-30 05:21:29"
 }
