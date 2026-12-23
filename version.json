@@ -1,8 +1,8 @@
 {
     "versionCode":  54,
     "versionName":  "1.4.2",
-    "buildId":  "20261223010428",
-    "changelog":  "🎉 Major Update v1.4.2\n\n✅ Synced with Warung Life Simulator v1.4.2\n✅ All memory offsets verified (52 GameState + 37 catalog items)\n✅ Phase 1 improvements integrated:\n   - ErrorHandler (global crash prevention)\n   - ValidationHelper (input validation)\n   - SettingsManager (settings persistence with presets)\n   - ModConstants (100+ centralized constants)\n\n🚀 New Features:\n   - Quick presets: Santai, Grinding, OP modes\n   - Settings export/import (JSON)\n   - Enhanced error handling \u0026 logging\n   - Dangerous action confirmations\n\n📊 Improvements:\n   - Code quality: ⬆️ 80%\n   - User safety: ⬆️ 100%\n   - Expected bug reduction: ⬇️ 70%\n\n📱 APK: 2.71 MB, production ready\nBuilt: 2026-12-23 08:05:54 WIB",
-    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_1.4.2-54_20261223010428.apk",
-    "releaseDate":  "2026-12-23 08:11:52"
+    "buildId":  "20261223083039",
+    "changelog":  "Pembaruan WL Mod Menu v1.4.2 (Pure ROOT)",
+    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_1.4.2-54_20261223083039.apk",
+    "releaseDate":  "2026-12-23 08:32:13"
 }
