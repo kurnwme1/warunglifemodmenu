@@ -1,8 +1,8 @@
 {
     "versionCode":  55,
     "versionName":  "2.0",
-    "buildId":  "20261226153823",
-    "changelog":  "Fix Auto Layani v2.0 (slotHints dinamis, antrean klikRunning, posisi lencana/header 24px, Tolak Utang 3-tombol, REFILL_LOW_STOCKS segar), pemilih Safe Mode vs Barbar Mode di halaman utama APK, \u0026 penataan ulang kategori 8/10 tab.",
-    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_2.0-55_20261226153823.apk",
-    "releaseDate":  "2026-12-26 15:39:27"
+    "buildId":  "20261226200932",
+    "changelog":  "v2.0 Build 20261226200932: Fix Stok Barbar (Stay 99 gratis, pencarian \u0026 tombol cepat 99), Auto Tekan Pop-Up Warung (CICIL 0%/Kasih Utang, tolak minigame, Borongan, Jumatan), Auto Set Harga Jual (Pasaran 1.0x/Laris 0.85x Safe \u0026 Barbar 2x-10x), Buka Aset v2.0, Mustika Naga Rp250rb, DANA/DANA+, dan indikator bubble mode.",
+    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_2.0-55_20261226200932.apk",
+    "releaseDate":  "2026-12-26 20:10:46"
 }
