@@ -1,8 +1,8 @@
 {
-    "versionCode":  54,
-    "versionName":  "1.4.2",
-    "buildId":  "20261223084308",
-    "changelog":  "Pembaruan WL Mod Menu v1.4.2 (Pure ROOT)",
-    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_1.4.2-54_20261223084308.apk",
-    "releaseDate":  "2026-12-23 08:44:18"
+    "versionCode":  53,
+    "versionName":  "1.3.1",
+    "buildId":  "20261226135710",
+    "changelog":  "Pembaruan WL Mod Menu v1.3.1 (Code 53): sinkronisasi penuh ke Warung Life Simulator v2.0, touch injector evdev dengan fallback input tap/swipe, konfirmasi 2-langkah Safe Mode, \u0026 opsi target/cash reserve Auto-Refill.",
+    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_1.3.1-53_20261226135710.apk",
+    "releaseDate":  "2026-12-26 13:58:20"
 }
