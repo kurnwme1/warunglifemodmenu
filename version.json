@@ -1,8 +1,8 @@
 {
     "versionCode":  55,
     "versionName":  "2.0",
-    "buildId":  "20261226144929",
-    "changelog":  "Fix Auto Layani v2.0: baca isi keranjang \u0026 custPtr anti-miss item, hindari loop stok habis (_tersedia), kompensasi geser lencana turun, serta jalur sentuh input tap stabil.",
-    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_2.0-55_20261226144929.apk",
-    "releaseDate":  "2026-12-26 14:50:29"
+    "buildId":  "20261226153823",
+    "changelog":  "Fix Auto Layani v2.0 (slotHints dinamis, antrean klikRunning, posisi lencana/header 24px, Tolak Utang 3-tombol, REFILL_LOW_STOCKS segar), pemilih Safe Mode vs Barbar Mode di halaman utama APK, \u0026 penataan ulang kategori 8/10 tab.",
+    "downloadUrl":  "https://github.com/kurnwme1/warunglifemodmenu/releases/download/latest/WarungLifeMM_2.0-55_20261226153823.apk",
+    "releaseDate":  "2026-12-26 15:39:27"
 }
